@@ -1,9 +1,7 @@
-**Hi, I'm John 👋**
+**Things I'm making 🔭**
 
-Things I'm making...
-
-- A multiplayer word game where every letter adds up: [Alphabet Soup](https://alphabetsoup.club)
-- A frustrating game about a very brave bunny: [Shurikens Hurt](https://shurikenshurt.com)
+- A multiplayer word game where every letter adds up → [Alphabet Soup](https://alphabetsoup.club)
+- A frustrating game about a very brave bunny → [Shurikens Hurt](https://shurikenshurt.com)
 
 <!--
 **johnchinjew/johnchinjew** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
